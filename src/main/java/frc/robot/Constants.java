@@ -4,6 +4,9 @@
 
 package frc.robot;
 
+import edu.wpi.first.wpilibj.XboxController.Axis;
+import edu.wpi.first.wpilibj.XboxController.Button;
+
 /**
  * The Constants class provides a convenient place for teams to hold robot-wide numerical or boolean
  * constants. This class should not be used for any other purpose. All constants should be declared
@@ -12,8 +15,35 @@ package frc.robot;
  * <p>It is advised to statically import this class (or one of its inner classes) wherever the
  * constants are needed, to reduce verbosity.
  */
-public final class Constants {
-  public static class OperatorConstants {
-    public static final int kDriverControllerPort = 0;
-  }
+public class Constants {
+
+    public static final class ControllerConstants {
+      public static final int k_driverControllerPort = 0; // Driver
+
+      public static final int k_rightTrigger = Axis.kRightTrigger.value; 
+      public static final int k_leftTrigger = Axis.kLeftTrigger.value; 
+      public static final int k_rightBumper = Button.kRightBumper.value; 
+      public static final int k_leftBumper = Button.kLeftBumper.value; 
+      
+      public static final int k_A = Button.kA.value;
+      public static final int k_B = Button.kB.value;
+      public static final int k_X = Button.kX.value; 
+      public static final int k_Y = Button.kY.value;
+
+      public static final int k_Start = Button.kStart.value; //reset NavX on driver
+      public static final int k_Back = Button.kBack.value;
+
+      public static final double k_controllerDeadband = 0.2;
+    
+    }
+    
+    public static final class ShooterConstants {
+      public static final int k_indexerMotorID = 0;
+      public static final int k_shooterMotorID = 1;
+
+      public static final double k_indexerRunSpeed = 0.8;
+      public static final double k_shooterRunSpeed = 0.8;
+    }
+
+    
 }
