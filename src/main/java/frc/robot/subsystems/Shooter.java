@@ -33,11 +33,11 @@ public class Shooter extends SubsystemBase {
   }
 
   public void shoot() {
-    m_shooter.set(ShooterConstants.k_shooterRunSpeed);
+    m_shooter.set(-ShooterConstants.k_shooterRunSpeed);
   }
 
   public void reverseShooter() {
-    m_shooter.set(-ShooterConstants.k_shooterRunSpeed);
+    m_shooter.set(ShooterConstants.k_shooterRunSpeed);
   }
 
   public void stopIndexing() {
